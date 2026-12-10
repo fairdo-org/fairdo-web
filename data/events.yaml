@@ -38,7 +38,7 @@
   description: "Speaker: Laura Biven, Dimitris Koureas"
   #link: "https://gwdg.zoom.us/meeting/register/xEPT9aRkQKWqdR4NOn56lA"
   #linkText: "Registration Link"
-  link: https://drive.google.com/drive/folders/1UdFoSejZ4bPTO4Pnp6iPrDTGB6W9BI0d?usp=drive_link
+  link: "https://drive.google.com/drive/folders/1UdFoSejZ4bPTO4Pnp6iPrDTGB6W9BI0d?usp=drive_link"
   liknkText: "Slides & Recording"
   announcement: "https://drive.google.com/file/d/1jzSCzhFp-BgN2z8hghCVuc4dgNagP661/view?usp=drive_link"
 
@@ -49,8 +49,10 @@
   location: "Online"
   category: "Webinar"
   description: "Speaker: Erik Schultes"
-  link: "https://gwdg.zoom.us/meeting/register/89vyd_ozTmSjlDEOyQqbLQ"
-  linkText: "Registration Link"
+  #link: "https://gwdg.zoom.us/meeting/register/89vyd_ozTmSjlDEOyQqbLQ"
+  #linkText: "Registration Link"
+  link: "https://drive.google.com/drive/folders/1XrGTf5RSIsDo2AeCVts05x8Kj5KszXJF?usp=drive_link"
+  linkText: "Slides & Recording"
   announcement: "https://drive.google.com/file/d/13FjYI3XRUf8mIUlDrN0lquunH1AZ_l4B/view?usp=drive_link"
 
 - date: "2026-09-15"
@@ -75,7 +77,7 @@
   description: "Speakers: Paolo Budroni, Peter Wittenburg; The current practices can’t be continued since they will hamper making AI a commodity and addressing UN’s Sustainable Development Goals. A framework is required that also takes into account the different views and interests, that addresses sovereignty, transparency, traceability, accountability and persistence."
   #link: "https://gwdg.zoom.us/meeting/register/R3gMgG7FRRuJIFECoGOfXg"
   #linkText: "Registration Link"
-  link: https://drive.google.com/drive/folders/1HjsxBEtngQ0ukYZnf9AV_hoSBtphAiAz?usp=drive_link
+  link: "https://drive.google.com/drive/folders/1HjsxBEtngQ0ukYZnf9AV_hoSBtphAiAz?usp=drive_link"
   linkText: "Slides & Recording"
   announcement: "https://drive.google.com/file/d/1TDworyWTw3vHhZN393wU3CtvTaIuixss/view?usp=sharing"
 
