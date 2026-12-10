@@ -4,7 +4,7 @@ Usage:
 Renders a simple bulleted list of events from data/events.yml for the given category.
 */}}
 
-{{ $events := .Site.Data.events }}
+{{ $events := hugo.Data.events }}
 {{ $category := .Get "category" }}
 {{ $list := slice }}
 {{ range $events }}
