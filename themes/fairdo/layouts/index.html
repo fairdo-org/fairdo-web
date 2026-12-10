@@ -64,7 +64,7 @@
         {{/* Counts derived from data/members.yaml (same logic as the members page) */}}
         {{ $institutions := 0 }}
         {{ $countries := 0 }}
-        {{ with $.Site.Data.members }}
+        {{ with hugo.Data.members }}
           {{ $affiliations := slice }}
           {{ $countryCodes := slice }}
           {{ range . }}
