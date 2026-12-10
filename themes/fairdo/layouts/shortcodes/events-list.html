@@ -19,7 +19,7 @@ Renders a simple bulleted list of events from data/events.yml for the given cate
 </p>
 {{ else }}
 <ul>
-  {{ range $list }}
+  {{ range sort $list "sortDate" "desc" }}
   <li>
     <strong>{{ .title }}</strong>
     {{ with .date }}– {{ . }}{{ end }}
