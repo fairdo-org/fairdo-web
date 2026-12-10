@@ -15,13 +15,13 @@
     <!-- Stats bar -->
     <div class="members-stats">
       <div class="members-stat">
-        <span class="members-stat__number">{{ len .Site.Data.members }}</span>
+        <span class="members-stat__number">{{ len hugo.Data.members }}</span>
         <span class="members-stat__label">Members</span>
       </div>
       <div class="members-stat">
         <span class="members-stat__number">
           {{ $countries := slice }}
-          {{ range .Site.Data.members }}
+          {{ range hugo.Data.members }}
             {{ $countries = $countries | append .country }}
           {{ end }}
           {{ len ($countries | uniq) }}
@@ -31,7 +31,7 @@
       <div class="members-stat">
         <span class="members-stat__number">
           {{ $affiliations := slice }}
-          {{ range .Site.Data.members }}
+          {{ range hugo.Data.members }}
             {{ $affiliations = $affiliations | append .affiliation }}
           {{ end }}
           {{ len ($affiliations | uniq) }}
@@ -53,12 +53,12 @@
 
     <!-- Member count -->
     <p class="members-count" id="members-count">
-      Showing {{ len .Site.Data.members }} members
+      Showing {{ len hugo.Data.members }} members
     </p>
 
     <!-- Member grid -->
     <div class="members-grid" id="members-grid">
-      {{ range .Site.Data.members }}
+      {{ range hugo.Data.members }}
         <div class="member-card"
           data-name="{{ .name | lower }}"
           data-affiliation="{{ .affiliation | lower }}"
